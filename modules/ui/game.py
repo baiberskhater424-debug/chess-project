@@ -283,7 +283,7 @@ def _inject_style(board: chess.Board) -> None:
             color: {_WHITE_PIECE} !important; -webkit-text-fill-color: {_WHITE_PIECE} !important;
             -webkit-text-stroke: 1.4px #3a2a17;   /* dark outline on cream pieces */
             text-shadow: 0 2px 3px rgba(0,0,0,0.55);
-            transform: translateY(-4px) !important;
+            transform: translateY(-15px) !important;
         }}
         [class*="st-key-sqb"] .stButton > button p {{
             color: {_BLACK_PIECE} !important; -webkit-text-fill-color: {_BLACK_PIECE} !important;
